@@ -30,12 +30,10 @@ assets/
 ├── cv/
 │   └── Ahmed_Elngar_CV.pdf   CV downloaded by the hero "Download CV" button.
 └── images/           Every image as a real file (nothing inlined):
-    ├── cert-eg24-flutter.webp
     ├── cert-excel-access.webp
     ├── cert-hady-heikal.webp
     ├── cert-iti-flutter.webp
     ├── cert-office-2019.webp
-    ├── cert-orbscope.webp
     ├── depi-logo.webp
     ├── fit-1.webp
     ├── fit-2.webp
