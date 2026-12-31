@@ -1433,9 +1433,9 @@ img,svg,video{max-width:100%}
 @media(max-width:700px){.ref-card{flex-direction:column}.ref-visual{flex:none;height:262px;min-height:0}}
 
 /* ===== per-app themed background image behind the outside mockup ===== */
-.rv-styliq{background:linear-gradient(160deg,rgba(59,29,94,.72),rgba(21,10,46,.88)),url("../assets/images/styliq-2.webp") center/cover}
-.rv-metro{background:linear-gradient(160deg,rgba(11,61,145,.72),rgba(6,26,61,.88)),url("../assets/images/metro-3.webp") center/cover}
-.rv-fitlife{background:linear-gradient(160deg,rgba(15,118,110,.72),rgba(5,46,43,.88)),url("../assets/images/fit-2.webp") center/cover}
+.rv-styliq{background:linear-gradient(160deg,rgba(59,29,94,.72),rgba(21,10,46,.88)),url("../assets/images/bg-styliq.webp") center/cover}
+.rv-metro{background:linear-gradient(160deg,rgba(11,61,145,.72),rgba(6,26,61,.88)),url("../assets/images/bg-metro.webp") center/cover}
+.rv-fitlife{background:linear-gradient(160deg,rgba(15,118,110,.72),rgba(5,46,43,.88)),url("../assets/images/bg-fitlife.webp") center/cover}
 
 /* ===== clear borders around project cards ===== */
 .ref-card{border:1.5px solid rgba(167,139,250,.55);box-shadow:0 22px 48px rgba(0,0,0,.42)}
