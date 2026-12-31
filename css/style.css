@@ -1454,3 +1454,8 @@ img,svg,video{max-width:100%}
 .ref-visual{flex-basis:36%}
 .ref-body{padding:28px 34px}
 @media(max-width:700px){.ref-visual{flex-basis:auto}.ref-body{padding:22px}}
+
+/* ===== light mode: light app backgrounds ===== */
+html:not([data-theme="dark"]) .rv-styliq{background:linear-gradient(160deg,rgba(255,244,230,.35),rgba(243,232,255,.55)),url("../assets/images/pattern-light-styliq.webp?v=2") center/cover}
+html:not([data-theme="dark"]) .rv-metro{background:linear-gradient(160deg,rgba(230,242,255,.35),rgba(255,238,238,.5)),url("../assets/images/pattern-light-metro.webp?v=2") center/cover}
+html:not([data-theme="dark"]) .rv-fitlife{background:linear-gradient(160deg,rgba(232,255,244,.35),rgba(230,255,250,.55)),url("../assets/images/pattern-light-fitlife.webp?v=2") center/cover}
