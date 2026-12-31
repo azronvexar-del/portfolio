@@ -324,7 +324,7 @@ function renderProjects(){
       +   '<span class="ref-phone"><img src="'+p.steps[p.id==="styliq"?2:0].img+'" alt="" width="720" height="1280" loading="lazy" decoding="async" /></span>'
       + '</div>'
       + '<div class="ref-body">'
-      +   '<div class="ref-title"><span class="ref-icon ri-'+p.id+'">'+'<img src="'+p.steps[0].img+'" alt="" width="720" height="1280" loading="lazy" decoding="async" />'+'</span><h3>'+m.title+'</h3></div>'
+      +   '<div class="ref-title"><span class="ref-icon ri-'+p.id+'">'+'<img src="assets/images/bg-'+p.id+'.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" />'+'</span><h3>'+m.title+'</h3></div>'
       +   '<p class="ref-desc">'+m.short[lang]+'</p>'
       +   '<div class="ref-tags">'+m.chips.map(function(c){return "<span>"+c+"</span>";}).join("")+'</div>'
       +   '<div class="ref-foot"><button type="button" class="btn-outline-purple" data-open="'+i+'">'+I18N[lang].viewProject+' <span class="ph-arrow" aria-hidden="true">→</span></button>'
